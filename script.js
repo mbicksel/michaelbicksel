@@ -91,3 +91,12 @@ document.querySelectorAll(".yt").forEach(b => {
     b.replaceWith(f);
   });
 });
+
+// Cloudflare Web Analytics (visit counts: Cloudflare dashboard > Analytics & Logs > Web Analytics)
+(function () {
+  const s = document.createElement("script");
+  s.type = "module";
+  s.src = "https://static.cloudflareinsights.com/beacon.min.js";
+  s.dataset.cfBeacon = '{"token": "20ebd7c89bd04a83965bb5eb7e5fbab0"}';
+  document.head.appendChild(s);
+})();
